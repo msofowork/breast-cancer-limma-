@@ -1,4 +1,4 @@
-# breast-cancer-limma-# Breast Cancer vs Normal Gene Expression (GSE42568)
+Breast Cancer vs Normal Gene Expression (GSE42568)
 
 Differential expression analysis of 104 breast cancer and
 17 normal tissue samples using R, GEOquery, and limma.
